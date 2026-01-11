@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.build/
+.venv/
+venv/
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data (keep structure, not raw)
+data/raw/gtfs/
+data/raw/*.zip
+data/**/*.parquet
+data/**/*.feather
+data/**/*.csv
+
+# Outputs
+outputs/
+figures/
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
