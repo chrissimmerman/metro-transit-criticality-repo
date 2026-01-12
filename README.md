@@ -52,7 +52,7 @@ This repository is a structured, GitHub-friendly version of the original Jupyter
 
 ## Data requirements
 
-+This project expects a GTFS feed extracted to one of:
+This project expects a GTFS feed extracted to one of:
  
  - `data/raw/gtfs/` (**preferred**), or
  - `gtfs/` (fallback)
@@ -184,9 +184,9 @@ If you need faster iteration:
 
 ---
 
-## License
+##  License
 
-Choose a license appropriate for your intended use (e.g., MIT). If you plan to publish the repo publicly, add a `LICENSE` file.
+MIT
 
 ---
 
